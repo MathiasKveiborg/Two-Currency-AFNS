@@ -1,0 +1,20 @@
+# Proprietary data and generated outputs
+/data/*
+!/data/README.md
+/results/*
+!/results/README.md
+*.xlsx
+*.xls
+*.csv
+*.parquet
+# Python and local IDE files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.spyproject/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
